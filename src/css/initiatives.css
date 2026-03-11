@@ -1,0 +1,82 @@
+/* Title Styling */
+.Initiatives .title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.Initiatives .title h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  position: relative;
+  display: inline-block;
+}
+
+.Initiatives .title h1 span {
+  color: #ffc107;
+  text-transform: uppercase;
+}
+
+/* Responsive title adjustments */
+@media (max-width: 768px) {
+  .Initiatives .title h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .Initiatives .title h1 {
+    font-size: 1.5rem;
+  }
+  
+  .Initiatives .title {
+    margin-bottom: 20px;
+  }
+}
+
+.initiative-swiper {
+  width: 100%;
+  padding: 40px 0;
+}
+
+.initiative-slide {
+  width: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.initiative-slide img {
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.initiative-slide img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments for better mobile experience */
+@media (max-width: 768px) {
+  .initiative-swiper {
+    padding: 20px 0;
+  }
+  
+  .initiative-slide {
+    width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .initiative-swiper {
+    padding: 15px 0;
+  }
+  
+  .initiative-slide {
+    width: 200px;
+  }
+}

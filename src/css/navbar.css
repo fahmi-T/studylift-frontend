@@ -1,0 +1,17 @@
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.btn-outline-warning {
+  border-radius: 20px;
+  padding: 5px 15px;
+}

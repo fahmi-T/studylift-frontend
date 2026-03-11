@@ -1,0 +1,38 @@
+.funds {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.section-header h3 {
+  color: #9a7b3f;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.fund-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.fund-card:hover {
+  transform: translateY(-8px);
+}
+
+.fund-amount {
+  color: #9a7b3f;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.fund-btn {
+  width: 100%;
+  font-weight: 600;
+  border-radius: 30px;
+}

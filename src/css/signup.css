@@ -1,0 +1,41 @@
+.wrapper {
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.signUp {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  font-weight: 700;
+  color: #333;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+input.form-control {
+  border-radius: 8px;
+}
+
+.btn-success {
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+.text-center a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #198754;
+}
+
+.text-center a:hover {
+  text-decoration: underline;
+}
